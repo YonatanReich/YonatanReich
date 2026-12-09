@@ -28,7 +28,7 @@ I work on a vast tech stack, but I mainly love Graphics and embedded programming
 - A 3D game engine in C++ and OpenGL, built as a reusable library that games run on top of.
 - ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white) ![GLFW](https://img.shields.io/badge/GLFW-F7931E?style=flat-square) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 
-### [EcoGuard Agents](https://github.com/YonatanReich/EcoGuard-Agents) · *final-year project, grade 100*
+### [EcoGuard Agents](https://github.com/YonatanReich/EcoGuard-Agents) · *final-year Uni project, got me a grade of 100 and chosen as part of 2026 outstanding projects*
 - A multi-agent AI system that monitors natural disasters in Israel, selected for the department's Outstanding Projects list.
 - ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=claude&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
